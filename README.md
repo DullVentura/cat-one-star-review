@@ -6,9 +6,9 @@
 
 One-star review of a work-from-home setup, written in the voice of the house cat, for make.fun's "One-Star Review, Written by the Cat" bounty.
 
-> One star. His laptop is cold, his lap is booked, and the neighbour feeds me at five sharp. I have accepted her offer.
+> One star. I ran his video calls from the keyboard, got no treats, no lap. I have accepted the neighbour's offer.
 
-117 characters, 23 words, one line — cold laptop, booked lap, dinner at five sharp next door, and the cat has taken the better offer.
+112 characters, 21 words, one line — the cat ran the video calls from the keyboard, got no treats and no lap, and has accepted the neighbour's offer.
 
 ## Run it
 
